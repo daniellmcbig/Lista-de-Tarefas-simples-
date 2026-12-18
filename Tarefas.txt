@@ -1,0 +1,2 @@
+Tarefa :Banho.|Concluida :sim.
+Tarefa :Fazer janta.|Concluida :sim.
